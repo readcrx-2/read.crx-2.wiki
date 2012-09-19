@@ -27,3 +27,4 @@
 - 設定項目キー名規則
 - postMessageに使用する識別子の命名規則
 - app.messageにおけるメッセージタイプの命名規則
+- postMessage, app.Message, sendMessageの使い分け
