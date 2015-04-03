@@ -1,0 +1,47 @@
+### ビルド環境
+* ruby 2.1.5 (current 2.1.x stable)
+* nodejs (require npm)
+* ImageMagick
+
+### RedHat系
+* npmとImageMagickのインストール
+
+```shell
+yum install npm ImageMagick
+```
+
+### Debian系
+* 誰か書いてください。
+
+### 共通
+* rbenvを使ったrubyのインストール
+
+```shell
+git clone https://github.com/sstephenson/rbenv.git ~/.rbenv
+git clone https://github.com/sstephenson/ruby-build.git ~/.rbenv/plugins/ruby-build
+# 使っているshellに合わせて、リダイレクト先は調整してください。
+echo 'export PATH="$HOME/.rbenv/bin:$PATH"' >> ~/.bash_profile
+echo 'eval "$(rbenv init -)"' >> ~/.bash_profile
+source ~/.bash_profile
+# ruby 2.1.5のインストールとbundlerのインストール
+rbenv install 2.1.5
+# ユーザ環境全体に反映させたくない場合には適宜rbenv localを使ってください
+rbenv global 2.1.5
+rbenv rehash
+rbenv exec gem install bundler
+```
+
+* Build
+
+```shell
+# ソースとサブモジュールの取得
+git clone --recursive git://github.com/eru/read.crx-2.git
+cd read.crx-2
+
+# 依存関係の解決
+npm install
+bundle install
+
+# ビルド
+bundle exec rake
+```
