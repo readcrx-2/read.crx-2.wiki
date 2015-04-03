@@ -8,8 +8,8 @@
 * homebrewはインストール済みという想定です。
 
 ```shell
-# nodejs, ImageMagick, rbenvのインストール
-brew install node imagemagick rbenv
+# nodejs, ImageMagick, rbenv, ruby-buildのインストール
+brew install node imagemagick rbenv ruby-build
 # 使っているshellに合わせて、リダイレクト先は調整してください。
 echo 'if which rbenv > /dev/null; then eval "$(rbenv init -)"; fi'
 
