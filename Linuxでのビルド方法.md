@@ -45,3 +45,5 @@ bundle install
 # ビルド
 bundle exec rake
 ```
+
+* 以上の手順で、read.crx-2/debugにビルド済みのコードができるので、それをGoogle Chromeのパッケージ化されていない拡張機能を読み込む...より選択してください。
