@@ -86,7 +86,7 @@ RegExp=(<br>.*){2,}
   * または、プレフィックス文字列を半角英数で入力することでも、プレフィックス文字列として判定されなくなるため、同様に指定できます。
 
 ```
-Comment: レス中に「ID:abcdefgh」を含むもの※ノーマライズ処理によって「id:abcdefg」になる
+Comment: レス中に「ID:abcdefgh」を含むもの※ノーマライズ処理によって「id:abcdefgh」になる
  ID:abcdefgh
 Comment: レス中に「RegExp:NG機能」を含むもの。※ノーマライズ処理によって「regexp:ng機能」になる
 regexp:NG機能
