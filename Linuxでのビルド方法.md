@@ -2,12 +2,14 @@
 * ruby 2.1.5 (current 2.1.x stable)
 * nodejs (require npm)
 * ImageMagick
+* clamav
 
 ### RedHat系
-* npmとImageMagickのインストール
+* npmとImageMagickとclamavのインストール
 
 ```shell
-yum install npm ImageMagick
+yum install npm ImageMagick clamav
+freshclam
 ```
 
 ### Debian系
