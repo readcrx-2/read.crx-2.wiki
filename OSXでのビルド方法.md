@@ -3,15 +3,19 @@
 * ruby 2.1.5 (current 2.1.x stable)
 * nodejs (require npm)
 * ImageMagick
+* clamav
 
 ### 事前準備
 * homebrewはインストール済みという想定です。
 
 ```shell
-# nodejs, ImageMagick, rbenv, ruby-buildのインストール
-brew install node imagemagick rbenv ruby-build
+# nodejs, ImageMagick, clamav,rbenv, ruby-buildのインストール
+brew install node imagemagick clamav rbenv ruby-build
 # 使っているshellに合わせて、リダイレクト先は調整してください。
 echo 'if which rbenv > /dev/null; then eval "$(rbenv init -)"; fi'
+
+#clamavのウイルス検知ファイルの更新
+freshclam
 
 # ruby 2.1.5のインストールとbundlerのインストール
 rbenv install 2.1.5
