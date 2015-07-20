@@ -12,7 +12,7 @@
 # nodejs, ImageMagick, clamav, rbenv, ruby-buildのインストール
 brew install node imagemagick clamav rbenv ruby-build
 # 使っているshellに合わせて、リダイレクト先は調整してください。
-echo 'if which rbenv > /dev/null; then eval "$(rbenv init -)"; fi' | ~/.bashrc
+echo 'if which rbenv > /dev/null; then eval "$(rbenv init -)"; fi' >> ~/.bash_profile
 
 # clamavの設定ファイルのコピー
 cp /usr/local/etc/clamav/freshclam.conf{.sample,}
