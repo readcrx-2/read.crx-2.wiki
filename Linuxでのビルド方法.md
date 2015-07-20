@@ -5,10 +5,13 @@
 * clamav
 
 ### RedHat系 (Fedora 21で確認)
-* npmとImageMagickとclamavのインストール
 
 ```shell
+# npmとImageMagickとclamavのインストール
 yum install npm ImageMagick clamav clamav-update
+# Exampleを削除
+sed -i'' -e 's/Example//g' /etc/freshclam.conf
+# clamavのウイルス定義ファイルを更新
 freshclam
 ```
 
