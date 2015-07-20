@@ -4,11 +4,11 @@
 * ImageMagick
 * clamav
 
-### RedHat系
+### RedHat系 (Fedora 21で確認)
 * npmとImageMagickとclamavのインストール
 
 ```shell
-yum install npm ImageMagick clamav
+yum install npm ImageMagick clamav clamav-update
 freshclam
 ```
 
