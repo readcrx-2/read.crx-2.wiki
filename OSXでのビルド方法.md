@@ -9,10 +9,17 @@
 * homebrewはインストール済みという想定です。
 
 ```shell
-# nodejs, ImageMagick, clamav,rbenv, ruby-buildのインストール
+# nodejs, ImageMagick, clamav, rbenv, ruby-buildのインストール
 brew install node imagemagick clamav rbenv ruby-build
 # 使っているshellに合わせて、リダイレクト先は調整してください。
-echo 'if which rbenv > /dev/null; then eval "$(rbenv init -)"; fi'
+echo 'if which rbenv > /dev/null; then eval "$(rbenv init -)"; fi' | ~/.bashrc
+
+# clamavの設定ファイルのコピー
+cp /usr/local/etc/clamav/freshclam.conf{.sample,}
+# Exampleを削除
+/usr/bin/sed -i '' -e 's/Example//g' /usr/local/etc/clamav/freshclam.conf
+# 定義ファイルの更新で失敗するので、ByteCodeのウイルス定義を未使用に
+/usr/bin/sed -i '' -e 's/#Bytecode yes/Bytecode no/g' /usr/local/etc/clamav/freshclam.conf
 
 #clamavのウイルス検知ファイルの更新
 freshclam
