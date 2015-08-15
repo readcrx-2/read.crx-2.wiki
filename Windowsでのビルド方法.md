@@ -17,6 +17,7 @@ gem install bundler
 
 setx CHROME_LOCATION {chrome.exeのあるパス}
 (setx read.crx-2-id {read.crx 2のデバッグ時のid}) #不要かもしれない(一度ビルドした後、ビルド済みコードを読み込んだときのid)
+(setx read.crx-2-pem-path {read.crx 2の秘密鍵のパス}　#sync2ch-betaより実装(半角スペースにすると、秘密鍵なしでパックします)
 ```
 
 * Build
