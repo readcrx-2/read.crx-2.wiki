@@ -10,3 +10,7 @@
 - openの同期がうまく作動していない？
 - 取得してから同期できないものを捨てているため、historyが最大まで同期されない(修正予定)
 - 常に起動時/終了時に同期されてしまう(手動同期設定を設けて修正予定)
+
+# issueリンク
+[[S--Minecraft#16|https://github.com/S--Minecraft/read.crx-2/issues/16]]  
+[[readcrx-2#20|https://github.com/readcrx-2/read.crx-2/issues/20]]
