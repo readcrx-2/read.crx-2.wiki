@@ -155,7 +155,7 @@ RegExpID:i$
 
 ```
 Comment: 3行以上あるレスは表示しない
-RegExp=(<br>.*){2,}
+RegExp:(<br>.*){2,}
 ```
 
 ### Tips
