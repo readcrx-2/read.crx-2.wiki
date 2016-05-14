@@ -46,6 +46,7 @@ DOMの構造はインスペクタで確認出来ます。
 .received //受信済みのレス。つまり、.received + article以降が新しく受信したレスになります。
 .one //>>1と同一人物のレスだと判定されたレス
 .aa //本文中にAAを含んでいると判定されたレス
+[data-rescount] //属性値で、返信数が3ならば"1 2 3"のような値が設定されます。(version >= 1.2.0)
 
 //その他
 .ob //名前表記中の、トリップや節穴等、システムが付与した文字列
@@ -85,6 +86,23 @@ DOMの構造はインスペクタで確認出来ます。
 .thumbnail > a > img {
   max-height: 600px;
   max-width: 800px;
+}
+```
+
+* 返信がついてないレスを非表示\(version >= 1.2.0\)
+
+```css
+article:not([data-rescount]) {
+  color: blue;
+}
+```
+
+* 5以上返信がついているレスの本文を赤字+太字\(version >= 1.2.0\)
+
+```css
+article[data-rescount~="5"] .message {
+  color: red;
+  font-weight: bold;
 }
 ```
 
