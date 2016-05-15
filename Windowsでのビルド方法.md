@@ -3,7 +3,7 @@
 * nodejs (require npm)
 * ImageMagick
 * clamav
-* MinGW (必要かもしれません)
+* MinGW
 
 ### 事前準備
 * ruby, nodejs, ImageMagick, clamav, ruby gemsはインストール済みでパスが通っているという想定です。
