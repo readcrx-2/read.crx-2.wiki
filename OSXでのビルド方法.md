@@ -37,7 +37,7 @@ rbenv exec gem install bundler
 
 ```shell
 # ソースの取得
-git clone --recursive git://github.com/eru/read.crx-2.git
+git clone git://github.com/eru/read.crx-2.git
 cd read.crx-2
 
 # 依存関係の解決
