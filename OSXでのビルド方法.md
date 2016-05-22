@@ -36,12 +36,13 @@ rbenv exec gem install bundler
 * Build
 
 ```shell
-# ソースとサブモジュールの取得
+# ソースの取得
 git clone --recursive git://github.com/eru/read.crx-2.git
 cd read.crx-2
 
 # 依存関係の解決
 npm install
+node_modules/.bin/typings install
 bundle install
 
 # ビルド
