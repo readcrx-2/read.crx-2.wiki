@@ -13,7 +13,8 @@ read.crx 2やブラウザのアップデートにより、設定したCSSが、�
 * _/view/sidemenu.html_: 板一覧
 * _/view/bookmark.html_: ブックマーク表示
 * _/view/board.html_: 板表示
-* _/view/history.html_: 履歴表示
+* _/view/history.html_: 閲覧履歴表示
+* _/view/writehistory.html_: 書込履歴表示
 * _/view/thread.html_: スレッド表示
 * _/view/inputurl.html_: 「URLを指定して開く」
 
@@ -59,6 +60,10 @@ DOMの構造はインスペクタで確認出来ます。
 .anchor.disabled //極端に沢山のレスを指定したりしているアンカーには.disabledが付与されます。
 .anchor_id //本文中のID指定に付与されます
 .thumbnail //サムネイル表示に付与されます
+.beicon //beicon
+.beicon.emoticon //エモーティコン(version >= 0.95.4)
+.rock54 //Rock54の文字列 (version >= 1.5.0)
+.slipchange //SLIPを変更した際に出る「VIPQ2_EXTDAT～」の文字列 (version >= 1.6.0)
 ```
 
 ### 素敵なCSS
