@@ -12,6 +12,7 @@
 
 * 仕様
  * [[NGワード|NGワードの仕様]]
+ * [[ImageViewURLReplace.dat|ImageViewURLReplace.datの仕様]]
  * [[Sync2ch同期|Sync2ch同期の仕様]]β
  * [[ブックマーク関連|ブックマーク関連仕様]]※
 
