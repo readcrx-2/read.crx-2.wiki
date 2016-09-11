@@ -4,6 +4,8 @@
 * ImageMagick
 * clamav
 
+ImageMagickはビルドしなおすことが必要です
+
 ### RedHat系 (Fedora 21で確認)
 
 ```shell
