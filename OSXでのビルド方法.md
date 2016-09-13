@@ -11,7 +11,7 @@
 ```shell
 # nodejs, ImageMagick, clamav, rbenv, ruby-buildのインストール
 brew install node clamav rbenv ruby-build
-brew install --with-librsvg imagemagick
+brew reinstall imagemagick --with-librsvg --with-webp
 # 使っているshellに合わせて、リダイレクト先は調整してください。
 echo 'if which rbenv > /dev/null; then eval "$(rbenv init -)"; fi' >> ~/.bash_profile
 
