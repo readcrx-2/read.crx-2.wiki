@@ -1,12 +1,17 @@
 ### ビルド環境
 * ruby 2.1.5 (current 2.1.x stable)
 * nodejs (require npm)
-* ImageMagick
+* ImageMagick (require svg, webp support)
+
+   ```
+# imagemagick サポートフォーマットの確認
+identify -list format | egrep \(SVG\|WEBP\)
+ SVG  SVG       rw+   Scalable Vector Graphics (RSVG 2.40.12)
+WEBP* WEBP      rw-   WebP Image Format (libwebp 0.4.4[0203])
+   ```
 * clamav
 
-ImageMagickはビルドしなおすことが必要です
-
-### RedHat系 (Fedora 21で確認)
+### RedHat系 (Fedora 23で確認)
 
 ```shell
 # npmとImageMagickとclamavのインストール
