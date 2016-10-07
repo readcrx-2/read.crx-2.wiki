@@ -130,7 +130,7 @@ RegExpTitle:[0-9]+$
 
 ```
 Comment: 名前が空欄のレスは表示しない
-Name:^$
+RegExpName:^$
 ```
 
 #### メール正規表現
@@ -166,7 +166,7 @@ RegExpSlip:^ｱｳｱｳ.*
 
 ```
 Comment: 3行以上あるレスは表示しない
-RegExp:(<br>.*){2,}
+RegExpBody:(<br>.*){2,}
 ```
 
 ### その他
