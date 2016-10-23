@@ -1,6 +1,24 @@
 ## 共通
 - インデントはスペース二つ
 - なるべく、一行が80文字を超えないようにする
+- 複数条件のif文
+
+   ```javascript
+   // 80文字を超えない場合は、1行で
+   if (foo === true && baz === false) {
+      // do something
+   }
+
+   // 80文字を超える場合は、開き括弧で改行
+   if (
+      fooBazBar === true &&
+      xyzzy === true &&
+      spamHamEggs === false
+      hogehoge === false
+   ) {
+      // do something
+   }
+   ```
 
 ## Haml
 - ID名/クラス名にはスネークケースを用いる。（当初、なんとなくスネークケースを用いたのが理由。現状ユーザーCSSとの互換性を放棄してまで他形式に移る理由が無い）
