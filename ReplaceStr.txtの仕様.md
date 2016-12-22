@@ -32,3 +32,9 @@
 
 ## コメント行
 `//` `;` `'`で始まる行はコメントになります  
+
+# 例
+```
+<a href="http://jump.2ch.net/?http://www.nic">http://www.nic</a> ovideo.jp[tab]http://www.nicovideo.jp[tab]msg
+```
+ニコ動のURL置き換え
