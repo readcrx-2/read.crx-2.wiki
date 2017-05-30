@@ -2,11 +2,11 @@
 * nodejs 4.5～ (require npm)
 * clamav
 
-### RedHat系 (Fedora 23で確認)
+### RedHat系 (Fedora 25で確認)
 
 ```shell
 # npmとclamavのインストール
-yum install npm clamav clamav-update
+dnf install npm clamav clamav-update
 # Exampleを削除
 sed -i'' -e 's/Example//g' /etc/freshclam.conf
 # clamavのウイルス定義ファイルを更新
