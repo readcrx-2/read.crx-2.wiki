@@ -13,8 +13,20 @@ sed -i'' -e 's/Example//g' /etc/freshclam.conf
 freshclam
 ```
 
-### Debian系
-* 誰か書いてください。
+### Debian系 (Ubuntu 16.04 LTSで確認)
+
+```shell
+# node,npmとclamavのインストール
+sudo apt-get install nodejs npm clamav
+# nodeのバージョンを確認
+node -v
+# 結果がv4.5.0未満だった場合はn packageをインストール
+sudo npm cache clean
+sudo npm install n -g
+# n packageを使用して最新版のnodeをインストール
+sudo n stable
+sudo ln -sf /usr/local/bin/node /usr/bin/node
+```
 
 ### 共通
 * Build
