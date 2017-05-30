@@ -17,7 +17,7 @@ cp /usr/local/etc/clamav/freshclam.conf{.sample,}
 # 定義ファイルの更新で失敗するので、ByteCodeのウイルス定義を未使用に
 /usr/bin/sed -i '' -e 's/#Bytecode yes/Bytecode no/g' /usr/local/etc/clamav/freshclam.conf
 
-#clamavのウイルス検知ファイルの更新
+# clamavのウイルス検知ファイルの更新
 freshclam
 ```
 
