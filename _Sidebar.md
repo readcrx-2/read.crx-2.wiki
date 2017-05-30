@@ -2,7 +2,7 @@
 
 * ビルド方法
   * [[Windows|Windowsでのビルド方法]]
-  * [[macOS|macOSでのビルド方法]]
+  * [[macOS|OSXでのビルド方法]]
   * [[Linux|Linuxでのビルド方法]]
 
 * [[開発方法]]
