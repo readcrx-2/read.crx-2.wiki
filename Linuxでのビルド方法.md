@@ -40,7 +40,7 @@ cd read.crx-2
 npm install
 
 # ビルド
-gulp
+npm run build
 ```
 
 * 以上の手順で、`read.crx-2/debug`にビルド済みのコードができるので、それをGoogle Chromeのパッケージ化されていない拡張機能を読み込む...より選択してください。
