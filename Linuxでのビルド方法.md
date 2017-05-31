@@ -5,12 +5,12 @@
 ### RedHat系 (Fedora 25で確認)
 
 ```shell
-# npmとclamavのインストール
-dnf install npm clamav clamav-update
-# Exampleを削除
-sed -i'' -e 's/Example//g' /etc/freshclam.conf
+# npmとclamavのインストール（※nodejsは、npmの依存関係でインストールされる)
+sudo dnf install npm clamav clamav-update
+# freshclamのconfigを変更（Exampleが書いてあると使用できない）
+sudo sed -i'' -e 's/Example//g' /etc/freshclam.conf
 # clamavのウイルス定義ファイルを更新
-freshclam
+sudo freshclam
 ```
 
 ### Debian系 (Ubuntu 16.04 LTSで確認)
