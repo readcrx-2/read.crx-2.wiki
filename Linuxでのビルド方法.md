@@ -17,7 +17,7 @@ sudo freshclam
 
 ```shell
 # node,npmとclamavのインストール
-sudo apt-get install nodejs npm clamav
+sudo apt-get install nodejs nodejs-legacy npm clamav
 # nodeのバージョンを確認
 node -v
 # 結果がv4.5.0未満だった場合はn packageをインストール
