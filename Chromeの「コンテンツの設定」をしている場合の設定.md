@@ -1,0 +1,1 @@
+Chromeの「コンテンツの設定」で「JavaScript: デフォルトでブロック」をチェックしている場合、「例外の管理...」で`chrome-extension://eaibgccboimjelecbmgfjhakekfdcpeh/`を左に入れて右を「許可」にしないと書き込めません
