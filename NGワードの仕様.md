@@ -177,19 +177,57 @@ RegExpBody:(<br>.*){2,}
 
 #### NG除外レス番号
 * 各NG指定の前に`ignoreResNumber:`プレフィックスを付けることによって、指定したレス番をNG行にしないようにします。
+* 専用キーワード`Auto:`を指定することで、プログラムによる自動NGを停止させることができます。
+また、`Auto:`キーワードには、`$(`と`):`で囲むことによりng-typeを指定することができます。指定可能なng-typeは下記の通りです。
+  * `chain`: 「NGを連鎖させる」によるNG
+  * `chainID`: 「NG対象のIDを連鎖させる」によるNG
+  * `chainSLIP`: 「NG対象のSLIPを連鎖させる」によるNG
+  * `nothingID`: 「IDありスレのIDなしレスをNG」によるNG
+  * `nothingSLIP`: 「SLIPありスレのSLIPなしレスをNG」によるNG
+  * `repeatMessage`: 「連投レス(コピペ)」によるNG
+  * `forwordLink`: 「未来へのアンカー」によるNG
 * 以下に指定例を示します。
 
 ```
 Comment: リンクを含むレスは表示しない。但し、1は除外
 ignoreResNumber:1,ttp:
+
 Comment: 3行以上あるレスは表示しない。但し、1-10は除外
 ignoreResNumber:1-10,RegExp:(<br>.*){2,}
+
+Comment: 1については全ての自動NGを停止する。
+ignoreResNumber:1,Auto:
+
+Comment: 2-5についてはID連鎖とSLIP連鎖を停止する。
+ignoreResNumber:2-5,Auto:$(chainID,chainSLIP):
+```
+
+#### ng-typeごとのNG無効化
+* 各NG指定の前に`ignoreNgType:`プレフィックスを付けることによって、指定したNGワードを無効化します。
+* `ignoreNgType:`プレフィックスに続けて`$(`と`):`で囲むことにより、ng-typeを指定します。何も指定しない場合は全てのNGが対象になります。
+* 以下に指定例を示します。
+
+```
+Comment: 特定IDでは全てのNGを無視する。
+ignoreNgType:ID:12345678
+
+Comment: 指定スレではrepeatMessageとforwordLinkを無視する。
+ignoreNgType:$(repeatMessage,forwordLink):Title:もふもふなスレ
+
+Comment: 定型文はrepeatMessageとみなさない。
+ignoreNgType:$(repeatMessage):RegExpBody:^(おはよう|おやすみ)
+
+Comment: アンカーが複数存在する場合は連鎖NGを無視する。
+ignoreNgType:$(chain):RegExpBody:(>>[\d]+.*){2,}
+
+Comment: 指定したコテハンは本文のNGを無視する。
+ignoreNgType:$(word,body,regExpBody):Name:もふもふさん
 ```
 
 ### Tips
 
 * あぼーん表示
-    * [[ユーザーCSS#素敵なCSS]] 内を「あぼーん」で検索して下さい。
+  * 設定 -> NG機能 -> あぼーん表示する
 
 * プレフィックス文字列をNG指定したい場合
   * プレフィックス文字列の前に` （半角スペース）`を入れることで`通常文字列`として判定され、ノーマライズ処理によって、半角スペースが削除されます。
@@ -203,9 +241,10 @@ regexp:NG機能
 ```
 
 * 連鎖NG
-  * 設定内の「NGを連鎖させる」をオンにするとNGに返信したレスをNGできます
+  * 設定 -> NG機能 -> NGを連鎖させる
 
 ## 既定文字列
+
 ```
 RegExpTitle:.+\.2ch\.netの人気スレ
 Title:【漫画あり】コンビニで浪人を購入する方法
@@ -213,4 +252,5 @@ Title:★★ ２ちゃんねる\(sc\)のご案内 ★★★
 Title:浪人はこんなに便利
 Title:2ちゃんねるの運営を支えるサポーター募集
 ```
+
 旧機能「スレ・コンビニで浪人を購入する方法等のスレを非表示にする」と同等の動作をします
