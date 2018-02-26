@@ -179,13 +179,13 @@ RegExpBody:(<br>.*){2,}
 * 各NG指定の前に`ignoreResNumber:`プレフィックスを付けることによって、指定したレス番をNG行にしないようにします。
 * 専用キーワード`Auto:`を指定することで、プログラムによる自動NGを停止させることができます。
 また、`Auto:`キーワードには、`$(`と`):`で囲むことによりng-typeを指定することができます。指定可能なng-typeは下記の通りです。
-  * `chain`: 「NGを連鎖させる」によるNG
-  * `chainID`: 「NG対象のIDを連鎖させる」によるNG
-  * `chainSLIP`: 「NG対象のSLIPを連鎖させる」によるNG
-  * `nothingID`: 「IDありスレのIDなしレスをNG」によるNG
-  * `nothingSLIP`: 「SLIPありスレのSLIPなしレスをNG」によるNG
-  * `repeatMessage`: 「連投レス(コピペ)」によるNG
-  * `forwordLink`: 「未来へのアンカー」によるNG
+  * `Chain`: 「NGを連鎖させる」によるNG
+  * `ChainID`: 「NG対象のIDを連鎖させる」によるNG
+  * `ChainSLIP`: 「NG対象のSLIPを連鎖させる」によるNG
+  * `NothingID`: 「IDありスレのIDなしレスをNG」によるNG
+  * `NothingSLIP`: 「SLIPありスレのSLIPなしレスをNG」によるNG
+  * `RepeatMessage`: 「連投レス(コピペ)」によるNG
+  * `ForwardLink`: 「未来へのアンカー」によるNG
 * 以下に指定例を示します。
 
 ```
@@ -199,7 +199,7 @@ Comment: 1については全ての自動NGを停止する。
 ignoreResNumber:1,Auto:
 
 Comment: 2-5についてはID連鎖とSLIP連鎖を停止する。
-ignoreResNumber:2-5,Auto:$(chainID,chainSLIP):
+ignoreResNumber:2-5,Auto:$(ChainID,ChainSLIP):
 ```
 
 #### ng-typeごとのNG無効化
