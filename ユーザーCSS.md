@@ -113,6 +113,41 @@ article[data-rescount~="5"] .message {
 }
 ```
 
+* 背景色:黒でも書き込みウィンドウだけ背景色:白と同じにする
+
+```css
+.view_write.theme_dark {
+  background-color: #f5f5f5;
+  color: #444;
+}
+.view_write.theme_dark header {
+  color: #444;
+}
+.view_write.theme_dark .preview {
+  background-color: #fff;
+  color: #000;
+}
+.view_write.theme_dark .iframe_container {
+  border-color: #ccc;
+}
+.view_write.theme_dark iframe {
+  background-color: #fff;
+}
+.view_write.theme_dark textarea, .view_write.theme_dark input:not([type="submit"]) {
+  border-color: #ccc;
+  background-color: #fff;
+  color: #444;
+  box-shadow: 0 1px 1px #ccc inset;
+}
+.view_write.theme_dark textarea:focus, .view_write.theme_dark input:not([type="submit"]):focus {
+  outline: none;
+  border-color: #36f;
+}
+.view_write.theme_dark textarea[disabled], .view_write.theme_dark input:not([type="submit"])[disabled] {
+  background-color: #fff;
+}
+```
+
 ### その他
 * [有志によるWiki](http://wikiwiki.jp/readcrx/?2%2FCSS)
 
