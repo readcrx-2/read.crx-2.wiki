@@ -32,7 +32,7 @@ DOMの構造はインスペクタで確認出来ます。
 .bookmark //ブックマーク板表示のliに付与されます
 
 //ブックマーク表示、板表示、履歴表示
-.table_sarch //検索中のtableに付与されます。[data-table_search_hit_count]に検索のヒット数が収められます。
+.table_search //検索中のtableに付与されます。[data-table_search_hit_count]に検索のヒット数が収められます。
   .table_search_hit //検索にヒットしたtrに付与されます
   .table_search_not_hit //検索にヒットしなかったtrに付与されます
 
