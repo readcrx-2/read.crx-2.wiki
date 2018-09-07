@@ -8,7 +8,8 @@
 ```shell
 flashclam
 
-(setx read.crx-2-pem-path {read.crx 2の秘密鍵のパス})　#半角スペースにすると、秘密鍵なしでパックします
+(setx read.crx-2-pem-path {read.crx 2(Chrome)の秘密鍵のパス})　#半角スペースにすると、秘密鍵なしでパックします
+(setx read.crx-2-api-cre {read.crx 2(Firefox)の秘密鍵のパス})
 ```
 
 * Build
@@ -22,7 +23,8 @@ cd read.crx-2
 npm install
 
 # ビルド
-npm run build
+npm run build:chrome #Chrome版
+npm run build:firefox #Firefox版
 ```
 
-* 以上の手順で、`read.crx-2/debug`にビルド済みのコードができるので、それをGoogle Chromeのパッケージ化されていない拡張機能を読み込む...より選択してください。
+* 以上の手順で、`read.crx-2/debug/chrome`または`read.crx-2/debug/firefox`にビルド済みのコードができるので、それをGoogle Chrome/Mozilla Firefoxのパッケージ化されていない拡張機能を読み込む...より選択してください。
