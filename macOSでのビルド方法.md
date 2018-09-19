@@ -1,6 +1,6 @@
 ### ビルド環境
 * homebrew
-* nodejs 4.5～ (require npm)
+* nodejs 7.6～ (require npm)
 * clamav
 
 ### 事前準備
