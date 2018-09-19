@@ -1,5 +1,5 @@
 ### ビルド環境
-* nodejs 4.5～ (require npm)
+* nodejs 7.6～ (require npm)
 * clamav
 
 ### 事前準備
