@@ -148,6 +148,20 @@ article[data-rescount~="5"] .message {
 }
 ```
 
+* IP表示のSLIPを橙色にする
+```css
+.view article[data-slip*="["][data-slip*="."][data-slip*="]"] > header .slip {
+  color: #F93;
+}
+```
+
+* 板でスレ名を改行しない
+```css
+td {
+  white-space: normal;
+}
+```
+
 ### その他
 * [有志によるWiki](http://wikiwiki.jp/readcrx/?2%2FCSS)
 
