@@ -5,6 +5,7 @@
 
 ### 事前準備
 * homebrewはインストール済みという想定です。
+* Apple Silicon版 Mac ではclamavのパスを /usr/local/etc/clamav から /opt/homebrew/etc/clamav に置き換えてください。
 
 ```shell
 # nodejs, clamavのインストール
