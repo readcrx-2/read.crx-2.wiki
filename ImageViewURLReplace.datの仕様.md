@@ -35,7 +35,7 @@ http:\/\/(?:www\.)?nicovideon?\.jp\/(?:(?:watch|thumb)(?:_naisho)?(?:\?v=|\/)|\?
 ```
 上からyoutube、ニコ動、その他画像になってます
 
-## 追記例(\\.(png|jpe?g|gif|bmp|webp)([\\?#:].*)?$	.$1$2の前に挿入)
+## 追記例(\\.(png|jpe?g|gif|bmp|webp)([\\?#:].*)?$[tab].$1$2の前に挿入)
 https\://pbs.twimg.com/media/～?format=～形式で貼り付けられた画像のサムネイルを表示
 ```
 https?:\/\/pbs\.twimg\.com\/media\/(.*)(\?format\=)(jpe?g).*[tab]https://pbs.twimg.com/media/$1.$3
