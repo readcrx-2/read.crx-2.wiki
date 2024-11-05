@@ -13,13 +13,13 @@
 * 仕様
   * [[NGワード|NGワードの仕様]]
   * [[ImageViewURLReplace.dat|ImageViewURLReplace.datの仕様]]
+  * [[ユーザーCSS]]
   * [[ReplaceStr.txt|ReplaceStr.txtの仕様]]
   * [[bbsmenu|bbsmenuの仕様]]
   * [[Sync2ch同期|Sync2ch同期の仕様]]β
   * [[ブックマーク関連|ブックマーク関連仕様]]※
 
 * Tips
-  * [[ユーザーCSS]]
   * [[Chromeの「コンテンツの設定」をしている場合の設定]]
 
 β:ベータ版実装
