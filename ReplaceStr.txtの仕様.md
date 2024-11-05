@@ -34,7 +34,12 @@
 `//` `;` `'`で始まる行はコメントになります  
 
 # 例
+httpsがついていないpbs.twimg.com/media/～にhttpsをつけてサムネイル表示
 ```
-<a href="http://jump.2ch.net/?http://www.nic">http://www.nic</a> ovideo.jp[tab]http://www.nicovideo.jp[tab]msg
+<rx2>(?<!https.*)(pbs\.twimg\.com)[tab]https://$1[tab]msg
 ```
-ニコ動のURL置き換え
+
+httpsがついていないi.imgur.com/～ or imgur.com/～にhttpsをつけてサムネイル表示
+```
+<rx2>(?<!https.*)(i?\.?)(imgur\.com)[tab]https://i.$2[tab]msg
+```
