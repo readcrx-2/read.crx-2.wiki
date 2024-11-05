@@ -162,6 +162,32 @@ td {
 }
 ```
 
+* 画像は全ぼかししマウスを3秒重ねたら表示(グロBOT対策)
+```css
+.thumbnail:not(:hover) { 
+filter: blur(5px) grayscale(100%);
+}
+.thumbnail:hover{
+transition-delay: 3s;
+}
+```
+
+*  NGレスにマウスを2秒重ねると一時表示(あぼーん表示するをON時)
+```css
+.ng .message {
+display: block !important;
+visibility: hidden;
+height: 0;
+}
+.ng:hover > .message {
+visibility: visible;
+color: gray;
+height: auto;
+transition-property: all;
+transition-delay: 2s;
+}
+```
+
 ### その他
 * [有志によるWiki](http://wikiwiki.jp/readcrx/?2%2FCSS)
 
