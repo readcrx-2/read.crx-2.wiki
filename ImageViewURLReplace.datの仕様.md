@@ -27,11 +27,18 @@
 `置き換えるURLの正規表現`でマッチした結果はそれぞれ`$&` `$1` `$2`...で取得できます  
 EXTRACT時の`B`でマッチした結果はそれぞれ`$EXTRACT` `$EXTRACT1` `$EXTRACT2`...で取得できます  
 
-# 既定文字列
+## 既定文字列
 ```
-^https?:\/\/(?:www\.youtube\.com\/watch\?(?:.+&)?v=|youtu\.be\/)([\w\-]+).*\thttps://img.youtube.com/vi/$1/default.jpg
-http:\/\/(?:www\.)?nicovideon?\.jp\/(?:(?:watch|thumb)(?:_naisho)?(?:\?v=|\/)|\?p=)(?!am|fz)[a-z]{2}(\d+)\thttp://tn-skr.smilevideo.jp/smile?i=$1
-\.(png|jpe?g|gif|bmp|webp)([\?#:].*)?$\t.$1$2
+^https?:\/\/(?:www\.youtube\.com\/watch\?(?:.+&)?v=|youtu\.be\/)([\w\-]+).*[tab]https://img.youtube.com/vi/$1/default.jpg
+http:\/\/(?:www\.)?nicovideon?\.jp\/(?:(?:watch|thumb)(?:_naisho)?(?:\?v=|\/)|\?p=)(?!am|fz)[a-z]{2}(\d+)[tab]http://tn-skr.smilevideo.jp/smile?i=$1
+\.(png|jpe?g|gif|bmp|webp)([\?#:].*)?$[tab].$1$2
 ```
-\tは[tab]に書き換えてください  
-上からyoutube、ニコ動、その他画像になってます  
+上からyoutube、ニコ動、その他画像になってます
+
+## 追記例(\\.(png|jpe?g|gif|bmp|webp)([\\?#:].*)?$	.$1$2の前に挿入)
+https\://pbs.twimg.com/media/～?format=～形式で貼り付けられた画像のサムネイルを表示
+```
+https?:\/\/pbs\.twimg\.com\/media\/(.*)(\?format\=)(jpe?g).*[tab]https://pbs.twimg.com/media/$1.$3
+https?:\/\/pbs\.twimg\.com\/media\/(.*)(\?format\=)(png).*[tab]https://pbs.twimg.com/media/$1.$3
+https?:\/\/pbs\.twimg\.com\/media\/(.*)(\?format\=)(gif).*[tab]https://pbs.twimg.com/media/$1.$3
+```
