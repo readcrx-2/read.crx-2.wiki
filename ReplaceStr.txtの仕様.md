@@ -36,10 +36,13 @@
 # 例
 httpsがついていないpbs.twimg.com/media/～にhttpsをつけてサムネイル表示
 ```
-<rx2>(?<!https.*)(pbs\.twimg\.com)[tab]https://$1[tab]msg
+<rx2>(?<!h?t?t?p?s?.*)(pbs\.twimg\.com)[tab]https://$1[tab]msg
+
+
 ```
 
 httpsがついていないi.imgur.com/～ or imgur.com/～にhttpsをつけてサムネイル表示
 ```
-<rx2>(?<!https.*)(i?\.?)(imgur\.com)[tab]https://i.$2[tab]msg
+<rx2>(?<!h?t?t?p?s?.*)(i?\.?)(imgur\.com)[tab]https://i.$2[tab]msg
+
 ```
