@@ -34,15 +34,15 @@
 `//` `;` `'`で始まる行はコメントになります  
 
 # 例
-httpsがついていないpbs.twimg.com/media/～にhttpsをつけてサムネイル表示
-```
-<rx2>(?<!h?t?t?p?s?.*)(pbs\.twimg\.com)[tab]https://$1[tab]msg
+httpsがついていないpbs.twimg.com/media/～にhttpsをつけてサムネイル表示(この設定と一緒にサムネイル表示にもwiki内容を追記要)
 
+```
+<rx2>(h?t?t?p?s?\:?\/?\/?)(pbs\.twimg\.com)[tab]https://pbs.twimg.com[tab]msg
 
 ```
 
 httpsがついていないi.imgur.com/～ or imgur.com/～にhttpsをつけてサムネイル表示
 ```
-<rx2>(?<!h?t?t?p?s?.*)(i?\.?)(imgur\.com)[tab]https://i.$2[tab]msg
+<rx2>(h?t?t?p?s?\:?\/?\/?)(i?\.?)(imgur\.com)[tab]https://i.imgur.com[tab]msg
 
 ```
