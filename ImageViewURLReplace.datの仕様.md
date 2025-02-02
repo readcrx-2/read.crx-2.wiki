@@ -42,3 +42,7 @@ https?:\/\/pbs\.twimg\.com\/media\/(.*)(\?format\=)(jpe?g).*[tab]https://pbs.twi
 https?:\/\/pbs\.twimg\.com\/media\/(.*)(\?format\=)(png).*[tab]https://pbs.twimg.com/media/$1.$3
 https?:\/\/pbs\.twimg\.com\/media\/(.*)(\?format\=)(gif).*[tab]https://pbs.twimg.com/media/$1.$3
 ```
+ニコニコのサムネイル表示　※元々あるニコ動の表示を消去し以下に差し替える
+```
+https:\/\/(?:www\.)?nicovideon?\.jp\/(?:(?:watch|thumb)(?:_naisho)?(?:\?v=|\/)|\?p=)(?!am|fz)[a-z]{2}(\d+)[tab]https://nicovideo.cdn.nimg.jp/thumbnails/$1/$1
+```
